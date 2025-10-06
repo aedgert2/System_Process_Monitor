@@ -1,0 +1,16 @@
+#ignore virtual environment folder
+venv/
+
+#Ignore Python cache files
+__pychache__/
+*.pyc
+*.pyo
+*.pyd
+
+#ignore system files
+.DS_Store
+Thumbs.db
+
+#Ignore logs or temporary files
+*.log
+*.tmp
